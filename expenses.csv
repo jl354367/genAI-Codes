@@ -1,0 +1,26 @@
+date,category,description,amount
+2026-03-01,Food,Grocery store,85.50
+2026-03-03,Transport,Monthly bus pass,60.00
+2026-03-05,Food,Restaurant dinner,42.75
+2026-03-08,Utilities,Electric bill,120.00
+2026-03-10,Entertainment,Netflix subscription,15.99
+2026-03-12,Health,Gym membership,45.00
+2026-03-15,Food,Coffee shop,8.50
+2026-03-18,Transport,Uber ride,22.30
+2026-03-20,Entertainment,Movie tickets,28.00
+2026-03-22,Health,Pharmacy,35.60
+2026-03-25,Food,Grocery store,92.40
+2026-03-28,Utilities,Internet bill,65.00
+2026-04-01,Food,Grocery store,78.90
+2026-04-03,Transport,Gas station,55.00
+2026-04-05,Entertainment,Spotify subscription,9.99
+2026-04-08,Health,Doctor visit,150.00
+2026-04-10,Food,Restaurant lunch,31.50
+2026-04-12,Utilities,Water bill,45.00
+2026-04-15,Transport,Car maintenance,280.00
+2026-04-18,Entertainment,Concert tickets,95.00
+2026-05-01,Food,Grocery store,95.30
+2026-05-02,Transport,Metro card refill,40.00
+2026-05-03,Health,Vitamin supplements,28.50
+2026-05-03,Utilities,Gas bill,88.00
+2026-05-03,Entertainment,Streaming services,25.98
